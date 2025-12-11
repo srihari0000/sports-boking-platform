@@ -1,0 +1,206 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+/* --- GLOBAL STYLES --- */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  /* Cool Modern Gradient Background */
+  background: linear-gradient(135deg, #091725 0%, #a6b7d5 100%); 
+  color: #120808;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* --- HEADER --- */
+header {
+  text-align: center;
+  color: white;
+  margin-bottom: 50px;
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  text-shadow: 0 4px 6px rgba(0,0,0,0.3);
+  letter-spacing: 2px;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  opacity: 0.9;
+  font-weight: 300;
+}
+
+/* --- COURT GRID --- */
+.court-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Responsive Grid */
+  gap: 30px;
+}
+
+/* --- ADVANCED CARD DESIGN --- */
+.court-card {
+  background: #0f2c495c; /* Slight Transparency */
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.5);
+}
+
+.court-card:hover {
+  transform: translateY(-10px); /* Lifts up on hover */
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+/* Court Type Badge */
+.badge {
+  
+  top: 15px;
+  right: 15px;
+  background: #210202;
+  color: white;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.badge.indoor { background: #cce5ff; color: #000; }
+.badge.outdoor { background: #3e9652; color: #000; }
+
+.court-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #f1f3f6;
+  margin-bottom: 10px;
+}
+
+.court-details {
+  color: #f8f9fab5;
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+  height: 40px; /* Keep height consistent */
+}
+
+.price-tag {
+  font-size: 1.3rem;
+  color: #27ae60;
+  font-weight: 800;
+  display: block;
+  margin-bottom: 20px;
+}
+
+/* --- BUTTONS --- */
+.book-btn {
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(45deg, #031629, #f8f9fa63);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s;
+  box-shadow: 0 4px 15px #091725;
+}
+
+.book-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(234, 240, 236, 0.6);
+}
+
+/* ADMIN TABLE */
+.booking-list-container {
+  margin-top: 80px; background: rgba(255, 255, 255, 0.05); 
+  padding: 30px; border-radius: 20px; border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.booking-list-container h2 { text-align: center; color: white; margin-bottom: 30px; font-weight: 600; }
+
+table { width: 100%; border-collapse: separate; border-spacing: 0 8px; }
+
+/* HEADINGS - White text on Dark Blue bg */
+th {
+  text-align: left; background-color: #003366; color: #ffffff;
+  font-size: 1rem; text-transform: uppercase; letter-spacing: 1px;
+  padding: 15px; font-weight: 800; border: 1px solid #004e92;
+}
+tr th:first-child { border-top-left-radius: 10px; border-bottom-left-radius: 10px; }
+tr th:last-child { border-top-right-radius: 10px; border-bottom-right-radius: 10px; }
+
+/* DATA CELLS - Black text on Light Blue bg */
+td {
+  background: #f0f8ff; padding: 15px; color: #000000; font-weight: 600;
+  border-top: 1px solid #dff9fb; border-bottom: 1px solid #dff9fb;
+}
+tr td:first-child { border-top-left-radius: 10px; border-bottom-left-radius: 10px; }
+tr td:last-child { border-top-right-radius: 10px; border-bottom-right-radius: 10px; }
+
+select { background: rgb(30, 212, 17); color: #0c2461; border: 1px solid #ccc; padding: 6px; border-radius: 5px; cursor: pointer; font-weight: bold; }
+.delete-btn {
+    background: #5e1111;
+    color: white;
+    border: none;
+    width: 100%;
+    height: 35px;
+    border-radius: 10px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s;
+}
+.delete-btn:hover { background: #ff6b81; }
+
+/* Status Badges */
+.status-select {
+  padding: 8px 12px;
+  border-radius: 20px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  outline: none;
+}
+
+.status-confirmed { background: #d4edda; color: #06f83a; }
+.status-cancelled { background: #f8d7da; color: #721c24; }
+.status-completed { background: #cce5ff; color: #004085; }
+
+/* Delete Button */
+
+
+.delete-btn:hover { background: #771717; }
+
+/* --- MODAL --- */
+.modal-overlay {
+  position: fixed;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex; justify-content: center; align-items: center;
+  backdrop-filter: blur(5px); /* Glass blur effect */
+  z-index: 1000;
+}
+
+.modal-content {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  width: 450px;
+  animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+  from { transform: translateY(50px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
